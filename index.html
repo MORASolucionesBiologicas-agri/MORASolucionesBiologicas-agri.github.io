@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sitio personal sencillo publicado con GitHub Pages." />
+  <title>{{TITULO_DEL_SITIO}} | {{TU_NOMBRE}}</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Cambia TODO lo que esté ENTRE {{LLAVES}} por tu información -->
+  <header class="site-header">
+    <nav class="container nav">
+      <div class="brand">{{TU_NOMBRE}}</div>
+      <a class="cta" href="mailto:{{TU_EMAIL}}">Contáctame</a>
+    </nav>
+    <section class="container hero">
+      <h1>{{TAGLINE}} 🚀</h1>
+      <p>{{SUBTITULO}} (ej. Emprendedora | Estudiante | Portafolio)</p>
+      <div class="hero-actions">
+        <a class="btn" href="#proyectos">Ver proyectos</a>
+        <a class="btn outline" href="mailto:{{TU_EMAIL}}">Escríbeme</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="sobre-mi" class="container section">
+      <h2>Sobre mí</h2>
+      <p>
+        {{SOBRE_MI}}
+        (Ejemplo: Soy {{TU_NOMBRE}}, me apasiona {{TU_PASION}}. Aquí comparto mis proyectos
+        y una forma de contactarme.)
+      </p>
+    </section>
+
+    <section id="proyectos" class="container section">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>{{PROYECTO_1_TITULO}}</h3>
+          <p>{{PROYECTO_1_DESC}} (¿Qué hiciste? ¿Qué aprendiste?)</p>
+          <a class="link" href="{{PROYECTO_1_URL}}" target="_blank" rel="noopener">Ver más</a>
+        </article>
+        <article class="card">
+          <h3>{{PROYECTO_2_TITULO}}</h3>
+          <p>{{PROYECTO_2_DESC}}</p>
+          <a class="link" href="{{PROYECTO_2_URL}}" target="_blank" rel="noopener">Ver más</a>
+        </article>
+        <article class="card">
+          <h3>{{PROYECTO_3_TITULO}}</h3>
+          <p>{{PROYECTO_3_DESC}}</p>
+          <a class="link" href="{{PROYECTO_3_URL}}" target="_blank" rel="noopener">Ver más</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="container section">
+      <h2>Contacto</h2>
+      <p>¿Te interesa colaborar o tienes dudas? Escríbeme:</p>
+      <p><a class="btn" href="mailto:{{TU_EMAIL}}">📧 {{TU_EMAIL}}</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> {{TU_NOMBRE}} — Hecho con GitHub Pages</small>
+    </div>
+  </footer>
+
+  <script>
+    // Coloca el año automáticamente
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
